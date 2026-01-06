@@ -21,10 +21,8 @@ The goal of EmergeRL is to develop an intelligent agent that can control traffic
 
 ## Requirements
 - **Python version:** 3.10
-- Install dependencies:
+- Install dependencies: pip install -r requirements.txt
 
-pip install -r requirements.txt
-
-Run the full Pygame simulation with RL: python pygame_test.py
-
-Run the environment in terminal mode: python run_gymnasium_env.py
+## Instructions
+- Run the full Pygame simulation with RL: python pygame_test.py
+- Run the environment in terminal mode: python run_gymnasium_env.py
